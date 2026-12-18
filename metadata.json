@@ -1,0 +1,6 @@
+{
+  "name": "SiBACom Certificate Portal — Sukkur IBA University",
+  "description": "Official certificate issuance, template design, and QR verification portal for SiBACom at Sukkur IBA University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
